@@ -1,0 +1,9 @@
+body{
+  background-color: rgb(25, 169, 195);
+}
+
+.btn{
+  width:80px;
+  height:40px;
+  background-color: aquamarine;
+}
